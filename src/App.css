@@ -261,6 +261,7 @@
   gap: 39px;
   flex-wrap: wrap;
   /* background-color: red; */
+  position: relative;
 }
 .product-card{
   width: 380px;
@@ -498,6 +499,52 @@ body{
   color:white;
   cursor: pointer;
 }
+.portal-container{
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: red; */
+  /* opacity: 0.2; */
+  background-color: #faf7f788;
+  overflow: hidden;
+  position: absolute;
+  top: 100px;
+}
+.portal-card h1{
+  color: white;
+  margin-top: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.portal-button button{
+  padding: 15px 30px;
+  background-color: orangered;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+.portal-button{
+  width: 100%;
+  height: 48%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.portal-card{
+  width: 50%;
+  height: 70%;
+  background-color:seagreen; 
+   border-radius: 10px;
+  /* margin: auto; */
+    display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  z-index: 1;
+}
 .logo{
   position: relative;
 }
@@ -525,5 +572,32 @@ body{
     padding: 5px;
     box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
     cursor: pointer;
+  }
+  .portal-card{
+    width: 90%;
+  }
+  .portal-card h1{
+    font-size: 1.7rem;
+    text-align: center;
+  }
+  .portal-button button{
+    padding: 20px 40px;
+  }
+}
+@media screen and (max-width:412px) {
+    .portal-card{
+    width: 90%;
+  }
+  .portal-card h1{
+    font-size: 1.7rem;
+    text-align: center;
+  }
+  .portal-button button{
+    padding: 20px 40px;
+  }
+}
+@media screen and (max-width:960px) {
+  .portal-card h1,.portal-button button{
+    font-size: 3rem;
   }
 }

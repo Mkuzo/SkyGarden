@@ -12,7 +12,7 @@ export const context = createContext()
 function App() {
   const [count, setCount] = useState(0)
   const [store,setStore] = useState([])
-  const  [search,setSearch] = useState('')
+  const  [search,setSearch] = useState()
   const [storeSearch,setStoreSearch] = useState([])
   useEffect(function(){
     if(store.length > 0){
